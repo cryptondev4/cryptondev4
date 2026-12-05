@@ -5,9 +5,6 @@
 
 <div align="center">
 
-<!-- Animated banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=220&section=header&text=CryptonDev&fontSize=54&fontAlignY=35&desc=Full-Stack%20%26%20AI%20Engineer&descSize=20&descAlignY=55&animation=fadeIn&fontColor=ffffff&descColor=e0f2fe" width="100%" alt="CryptonDev Header"/>
-
 <!-- Typing animation -->
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=90&lines=Full-Stack+Developer+%26+AI+Engineer;Building+AI+Agents+%26+Scalable+SaaS;PHP+%C2%B7+Laravel+%C2%B7+JavaScript+%C2%B7+MySQL;ZaminJob+%C2%B7+InvestorOS+%C2%B7+Telegram+Bots)](https://git.io/typing-svg)
 
